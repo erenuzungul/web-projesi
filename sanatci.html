@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="NAZAN SANAT — Nazan Uzungül Köse hakkında, sanat anlayışı, doğal malzeme ve dönüşüm odaklı atölye yaklaşımı."
+  />
+  <title>Sanatçı Hakkında — NAZAN SANAT</title>
+  <link rel="icon" type="image/png" href="images/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="NAZAN SANAT Ana Sayfa">
+        <span class="brand-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT Logosu" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-wordmark"><strong>NAZAN</strong> SANAT</span>
+          <span class="brand-sub">Sanat &amp; Paylaşım Atölyesi</span>
+        </span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <a href="index.html#eserler">Eserler</a>
+        <a href="index.html#programlar">Sanatla Buluşma</a>
+        <a href="index.html#yazilar">Yazılar</a>
+        <a href="sergiler.html">Sergiler</a>
+        <a href="sanatci.html" class="active" aria-current="page">Sanatçı</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-picker" id="theme-picker">
+          <button
+            id="theme-menu-btn"
+            class="icon-btn"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="theme-menu"
+            title="Web sitesi temasını değiştir"
+          >
+            <span id="theme-swatch-dot" class="theme-dot" aria-hidden="true"></span>
+            <span class="theme-label" id="theme-label">Toprak &amp; Kil</span>
+            <span class="theme-caret" aria-hidden="true">▾</span>
+          </button>
+
+          <div id="theme-menu" class="theme-menu" role="menu" aria-label="Tema seçici">
+            <p class="theme-menu-heading">Galeri Teması Seçin</p>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="ege" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f4f1ea"></i>
+                <i style="background:#496556"></i>
+                <i style="background:#4b6b7c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Ege Atölyesi</strong>
+                <small>Keten, adaçayı &amp; deniz</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="muze" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fafafa"></i>
+                <i style="background:#e5e5e5"></i>
+                <i style="background:#111111"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Müze Beyazı</strong>
+                <small>Saf minimalist galeri</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="gece" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#101214"></i>
+                <i style="background:#1f2328"></i>
+                <i style="background:#c9a46c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Gece Sergisi</strong>
+                <small>Koyu antrasit &amp; pirinç</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="eskiz" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fbf7ef"></i>
+                <i style="background:#1c2a44"></i>
+                <i style="background:#8b3a3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Eskiz Defteri</strong>
+                <small>Krem kâğıt &amp; çini laciverti</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="toprak" aria-checked="true">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f6f2eb"></i>
+                <i style="background:#9f563e"></i>
+                <i style="background:#1b1917"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Toprak &amp; Kil</strong>
+                <small>Taş grisi &amp; terakota</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="neseli" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fffaf1"></i>
+                <i style="background:#2b59c3"></i>
+                <i style="background:#e29c3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Neşeli Atölye</strong>
+                <small>Krem, kobalt &amp; aşı boyası</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Menüyü aç veya kapat"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- Alt Sayfa Başlığı -->
+    <section class="page-hero">
+      <div class="container page-hero-inner reveal">
+        <a href="index.html" class="breadcrumb-link">← Ana Sayfaya Dön</a>
+        <p class="eyebrow">NAZAN SANAT · Sanatçı Hakkında</p>
+        <h1>Nazan Uzungül Köse</h1>
+        <p class="page-hero-lead">
+          Malzemelerin yeniden hayat bulduğu, doğayla kurduğumuz ilişkiyi ve
+          dönüşümün estetiğini odağına alan üretim ve sanat paylaşım yolculuğu.
+        </p>
+      </div>
+    </section>
+
+    <!-- Biyografi & Sanat Anlayışı -->
+    <section class="section about-section">
+      <div class="container about-grid">
+        <figure class="about-visual reveal">
+          <div class="frame-mat">
+            <img
+              src="images/nazan-eser-08.jpg"
+              alt="NAZAN SANAT — Dağ Keçisi heykeli, Doğaya Bakış sergisi"
+            />
+          </div>
+          <figcaption>NAZAN SANAT · “Dağ Keçisi” — Doğaya Bakış Sergisi</figcaption>
+        </figure>
+
+        <div class="about-copy reveal">
+          <p class="eyebrow">Sanat Anlayışı</p>
+          <h2>Üretim &amp; Paylaşım Yolculuğu</h2>
+          <p>
+            Nazan Uzungül Köse, doğal ve yeniden değerlendirilen malzemelerle
+            ürettiği heykel-asamblaj, resim ve kağıt çalışmalarında doğayla
+            kurulan bağı, dönüşümü ve sürdürülebilir bir gelecek düşüncesini
+            sanatın diliyle görünür kılmayı amaçlar.
+          </p>
+          <p>
+            Bireysel ve ortak sergilerinin yanı sıra çocuklar, gençler ve
+            yetişkinlerle bir araya gelerek sanatı sevdirmeye, merakı canlı
+            tutmaya ve görme kültürünü paylaşmaya odaklanır. NAZAN SANAT ticari
+            bir satış platformu değil; eserlerin, sergilerin ve sanat
+            yazılarının paylaşıldığı açık bir kültür alanıdır.
+          </p>
+
+          <ul class="medium-tags" aria-label="Çalışma alanları">
+            <li>Heykel &amp; Asamblaj</li>
+            <li>Doğal Ahşap &amp; Dönüşüm</li>
+            <li>Yağlı Boya</li>
+            <li>Karma Teknik</li>
+            <li>Suluboya &amp; Eskiz</li>
+            <li>Sanat Okuryazarlığı</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atölye Yaklaşımı -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Atölye İlkeleri</p>
+            <h2>Sanata Yaklaşım</h2>
+          </div>
+          <p class="section-desc">
+            Eserlerin üretim sürecini ve izleyicilerle kurulan buluşmaları
+            şekillendiren üç temel eksen.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card reveal">
+            <span class="program-num">01</span>
+            <h3>Doğal Malzeme ve Bellek</h3>
+            <p>
+              Kıyıdan toplanan ahşap parçaları, ham keten, el yapımı kağıt ve
+              dantel gibi zamanın izini taşıyan malzemeler yeni hikayelere
+              dönüşür.
+            </p>
+          </article>
+
+          <article class="principle-card reveal">
+            <span class="program-num">02</span>
+            <h3>Her Yaşa Açık Merak</h3>
+            <p>
+              Sanatın kapalı bir uzmanlık alanı değil; çocukların oyununda,
+              gençlerin arayışında ve yetişkinlerin gündelik duraklarında
+              yaşayan bir dil olduğuna inanır.
+            </p>
+          </article>
+
+          <article class="principle-card reveal">
+            <span class="program-num">03</span>
+            <h3>Paylaşım Odaklı Üretim</h3>
+            <p>
+              Üretilen her işin sergiler, açık atölye sohbetleri ve okuma
+              notlarıyla çoğalması; izleyicinin de esere kendi gözünden ortak
+              olması hedeflenir.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Atölyeden Seçki & Eğitim -->
+    <section class="section about-section">
+      <div class="container about-grid">
+        <div class="about-copy reveal">
+          <p class="eyebrow">Atölye &amp; Buluşmalar</p>
+          <h2>Sanatsal Faaliyet Alanları</h2>
+          <ol class="bio-timeline">
+            <li>
+              <span class="bio-year">Sergiler</span>
+              <div>
+                <strong>Doğaya Bakış &amp; Seçili Sergi Buluşmaları</strong>
+                <p>Doğal ve dönüştürülmüş malzemelerle sürdürülebilirlik ve doğa temalı sergiler.</p>
+              </div>
+            </li>
+            <li>
+              <span class="bio-year">Atölye</span>
+              <div>
+                <strong>Malzeme, Doku ve Üç Boyutlu Formlar</strong>
+                <p>Buluntu ahşap, tekstil, heykel hamuru ve pigmentlerle özgün asamblaj ve resim çalışmaları.</p>
+              </div>
+            </li>
+            <li>
+              <span class="bio-year">Paylaşım</span>
+              <div>
+                <strong>Her Yaş İçin Sanat Buluşmaları ve Yazılar</strong>
+                <p>Çocuklar, gençler ve yetişkinlere sanatı sevdirmeye yönelik söyleşiler, okumalar ve tanıtım etkinlikleri.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+
+        <figure class="about-visual reveal">
+          <div class="frame-mat">
+            <img
+              src="images/WhatsApp Image 2026-11-29 at 20.19.56.jpeg"
+              alt="Üç Beyaz Kuş — Sanatçının heykel çalışması"
+            />
+          </div>
+          <figcaption>Atölye Çalışması · “Üç Beyaz Kuş”</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Alt Sayfa Yönlendirme -->
+    <section class="section subpage-cta">
+      <div class="container subpage-cta-inner reveal">
+        <div>
+          <p class="eyebrow">Keşfetmeye Devam Edin</p>
+          <h2>Sergileri inceleyin veya atölye ile iletişime geçin.</h2>
+        </div>
+        <div class="hero-actions">
+          <a href="sergiler.html" class="btn btn-primary">Sergiler Sayfası</a>
+          <a href="index.html#eserler" class="btn btn-outline">Tüm Eserler</a>
+          <a href="index.html#iletisim" class="btn btn-outline">İletişim</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-wrap footer-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT" class="footer-logo" />
+        </span>
+        <p>&copy; <span id="year"></span> NAZAN SANAT — Sergi ve Sanat Paylaşım Alanı.</p>
+      </div>
+      <a href="#ust" class="back-top">Yukarı dön ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

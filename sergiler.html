@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="NAZAN SANAT — Doğaya Bakış başta olmak üzere kişisel sergiler, karma sergiler, söyleşiler ve sanat buluşmaları."
+  />
+  <title>Sergiler &amp; Söyleşiler — NAZAN SANAT</title>
+  <link rel="icon" type="image/png" href="images/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="NAZAN SANAT Ana Sayfa">
+        <span class="brand-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT Logosu" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-wordmark"><strong>NAZAN</strong> SANAT</span>
+          <span class="brand-sub">Sanat &amp; Paylaşım Atölyesi</span>
+        </span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <a href="index.html#eserler">Eserler</a>
+        <a href="index.html#programlar">Sanatla Buluşma</a>
+        <a href="index.html#yazilar">Yazılar</a>
+        <a href="sergiler.html" class="active" aria-current="page">Sergiler</a>
+        <a href="sanatci.html">Sanatçı</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-picker" id="theme-picker">
+          <button
+            id="theme-menu-btn"
+            class="icon-btn"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="theme-menu"
+            title="Web sitesi temasını değiştir"
+          >
+            <span id="theme-swatch-dot" class="theme-dot" aria-hidden="true"></span>
+            <span class="theme-label" id="theme-label">Toprak &amp; Kil</span>
+            <span class="theme-caret" aria-hidden="true">▾</span>
+          </button>
+
+          <div id="theme-menu" class="theme-menu" role="menu" aria-label="Tema seçici">
+            <p class="theme-menu-heading">Galeri Teması Seçin</p>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="ege" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f4f1ea"></i>
+                <i style="background:#496556"></i>
+                <i style="background:#4b6b7c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Ege Atölyesi</strong>
+                <small>Keten, adaçayı &amp; deniz</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="muze" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fafafa"></i>
+                <i style="background:#e5e5e5"></i>
+                <i style="background:#111111"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Müze Beyazı</strong>
+                <small>Saf minimalist galeri</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="gece" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#101214"></i>
+                <i style="background:#1f2328"></i>
+                <i style="background:#c9a46c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Gece Sergisi</strong>
+                <small>Koyu antrasit &amp; pirinç</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="eskiz" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fbf7ef"></i>
+                <i style="background:#1c2a44"></i>
+                <i style="background:#8b3a3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Eskiz Defteri</strong>
+                <small>Krem kâğıt &amp; çini laciverti</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="toprak" aria-checked="true">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f6f2eb"></i>
+                <i style="background:#9f563e"></i>
+                <i style="background:#1b1917"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Toprak &amp; Kil</strong>
+                <small>Taş grisi &amp; terakota</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="neseli" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fffaf1"></i>
+                <i style="background:#2b59c3"></i>
+                <i style="background:#e29c3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Neşeli Atölye</strong>
+                <small>Krem, kobalt &amp; aşı boyası</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Menüyü aç veya kapat"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- Alt Sayfa Başlığı -->
+    <section class="page-hero">
+      <div class="container page-hero-inner reveal">
+        <a href="index.html" class="breadcrumb-link">← Ana Sayfaya Dön</a>
+        <p class="eyebrow">Seçili Kronoloji</p>
+        <h1>Sergiler &amp; Söyleşiler</h1>
+        <p class="page-hero-lead">
+          Kişisel ve karma sergilerin yanı sıra sergi mekanlarında her yaştan
+          ziyaretçiyle gerçekleştirilen eser okuma günleri ve sanat sohbetleri.
+        </p>
+      </div>
+    </section>
+
+    <!-- Öne Çıkan Sergi -->
+    <section class="section about-section">
+      <div class="container featured-exhibition">
+        <figure class="reveal">
+          <div class="frame-mat">
+            <img
+              src="images/WhatsApp Image 2026-11-29 at 20.19.50.jpeg"
+              alt="Doğaya Bakış / A Perspective on Nature — Hüseyin Köse ve Nazan Uzungül Köse sergisi"
+              style="object-position: center 18%;"
+            />
+          </div>
+        </figure>
+
+        <div class="featured-ex-copy reveal">
+          <span class="age-badge">Öne Çıkan Sergi · 11–20 Kasım / November</span>
+          <h2>DOĞAYA BAKIŞ</h2>
+          <p class="featured-ex-subtitle">A PERSPECTIVE ON NATURE</p>
+          <p class="featured-ex-artists">Hüseyin Köse ve Nazan Uzungül Köse</p>
+          <p class="featured-ex-venue">Kosa Hotel, Kaleiçi · 11–20 Kasım / November</p>
+          <p>
+            Doğaya Bakış, yalnızca malzemelerin yeniden hayat bulduğu bir sergi
+            değil; tüketim alışkanlıklarımızı, doğayla kurduğumuz ilişkiyi ve
+            bireysel sorumluluklarımızı yeniden düşünmeye davet eden bir sanat
+            buluşması. Her dönüşümün yeni bir başlangıç olabileceğini hatırlatan
+            sergi, daha sürdürülebilir bir gelecek için sanatın açtığı
+            imkânlara işaret ediyor.
+          </p>
+          <p class="featured-ex-en" lang="en">
+            A Perspective on Nature is more than an exhibition in which
+            materials find new life; it is an artistic encounter that invites us
+            to reconsider our consumption habits, our relationship with nature
+            and our individual responsibilities. Reminding us that every
+            transformation can mark a new beginning, the exhibition highlights
+            the possibilities that art opens up for a more sustainable future.
+          </p>
+          <div class="hero-actions">
+            <a href="index.html#eserler" class="btn btn-primary">Sergiden Eserleri Gör</a>
+            <a href="index.html#iletisim" class="btn btn-outline">Sergi &amp; Söyleşi Daveti</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sergi ve Söyleşi Arşivi -->
+    <section class="section exhibitions-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Arşiv</p>
+            <h2>Tüm Sergiler &amp; Buluşmalar</h2>
+          </div>
+          <p class="section-desc">
+            Kategoriye göre sergileri ve sanat söyleşilerini inceleyebilirsiniz.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Sergi türü filtresi">
+          <div class="filter-pills">
+            <button class="ex-filter-btn active" type="button" data-ex-filter="all" role="tab" aria-selected="true">
+              Tümü
+            </button>
+            <button class="ex-filter-btn" type="button" data-ex-filter="kisisel" role="tab" aria-selected="false">
+              Kişisel Sergi
+            </button>
+            <button class="ex-filter-btn" type="button" data-ex-filter="karma" role="tab" aria-selected="false">
+              Karma Sergi
+            </button>
+            <button class="ex-filter-btn" type="button" data-ex-filter="soylesi" role="tab" aria-selected="false">
+              Söyleşi &amp; Buluşma
+            </button>
+          </div>
+          <span id="exhibitions-count" class="gallery-count">7 etkinlik listeleniyor</span>
+        </div>
+
+        <ol id="exhibition-list" class="exhibition-list">
+          <li class="exhibition-item reveal" data-ex-type="karma">
+            <span class="ex-year">2026</span>
+            <div class="ex-main">
+              <h3>Doğaya Bakış / A Perspective on Nature</h3>
+              <p>Hüseyin Köse ve Nazan Uzungül Köse · Kosa Hotel, Kaleiçi · 11–20 Kasım / November</p>
+            </div>
+            <span class="ex-type">Sergi</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="kisisel">
+            <span class="ex-year">2026</span>
+            <div class="ex-main">
+              <h3>Sessiz Kıyılar — Sergi ve Ailelerle Eser Okuma Günü</h3>
+              <p>Galeri Pera · İstanbul — Doğal ahşap figürler, kuş heykelleri ve yağlı boya seçkisi.</p>
+            </div>
+            <span class="ex-type">Kişisel Sergi</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="soylesi">
+            <span class="ex-year">2026</span>
+            <div class="ex-main">
+              <h3>Buluntu Malzemeyle Hikaye Kurmak — Açık Söyleşi</h3>
+              <p>Karaköy Kültür Evi · İstanbul — Her yaştan katılımcıyla doku ve asamblaj sohbeti.</p>
+            </div>
+            <span class="ex-type">Söyleşi &amp; Buluşma</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="karma">
+            <span class="ex-year">2025</span>
+            <div class="ex-main">
+              <h3>Toprak, Işık ve Yüzey</h3>
+              <p>Çağdaş Sanat Alanı · İzmir — Doğal pigment ve dokulu yüzeyler üzerine karma sergi.</p>
+            </div>
+            <span class="ex-type">Karma Sergi</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="kisisel">
+            <span class="ex-year">2024</span>
+            <div class="ex-main">
+              <h3>Zamanın Dokusu</h3>
+              <p>Müze Gazhane · İstanbul — Atölye serisi, suluboya gözlemleri ve soyut çalışmalar.</p>
+            </div>
+            <span class="ex-type">Kişisel Sergi</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="soylesi">
+            <span class="ex-year">2024</span>
+            <div class="ex-main">
+              <h3>Gençlerle Eskiz Defteri ve Müze Okuma Buluşması</h3>
+              <p>Müze Gazhane · İstanbul — Sergi turu eşliğinde gözlem çizimi etkinliği.</p>
+            </div>
+            <span class="ex-type">Söyleşi &amp; Buluşma</span>
+          </li>
+
+          <li class="exhibition-item reveal" data-ex-type="karma">
+            <span class="ex-year">2023</span>
+            <div class="ex-main">
+              <h3>Kağıt Üzerinde Yeni Diller</h3>
+              <p>CerModern · Ankara — Füzen, mürekkep ve suluboya eserlerinden oluşan grup sergisi.</p>
+            </div>
+            <span class="ex-type">Karma Sergi</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Alt Sayfa Yönlendirme -->
+    <section class="section subpage-cta">
+      <div class="container subpage-cta-inner reveal">
+        <div>
+          <p class="eyebrow">Sergi &amp; Söyleşi İş Birliği</p>
+          <h2>Kültür merkezi, okul veya sergi daveti için ulaşabilirsiniz.</h2>
+        </div>
+        <div class="hero-actions">
+          <a href="sanatci.html" class="btn btn-outline">Sanatçı Hakkında</a>
+          <a href="index.html#iletisim" class="btn btn-primary">İletişime Geç</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-wrap footer-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT" class="footer-logo" />
+        </span>
+        <p>&copy; <span id="year"></span> NAZAN SANAT — Sergi ve Sanat Paylaşım Alanı.</p>
+      </div>
+      <a href="#ust" class="back-top">Yukarı dön ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

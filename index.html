@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="NAZAN SANAT — Eser sergisi, sergiler ve çocuklar, gençler ile yetişkinlere sanatı sevdirmeye yönelik tanıtım ve yazıların yer aldığı sanat alanı."
+  />
+  <title>NAZAN SANAT — Eserler, Sanat Buluşmaları &amp; Yazılar</title>
+  <link rel="icon" type="image/png" href="images/logo-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#ust" class="brand" aria-label="NAZAN SANAT Ana Sayfa">
+        <span class="brand-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT Logosu" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-wordmark"><strong>NAZAN</strong> SANAT</span>
+          <span class="brand-sub">Sanat &amp; Paylaşım Atölyesi</span>
+        </span>
+      </a>
+
+      <nav id="site-nav" class="site-nav" aria-label="Ana menü">
+        <a href="#eserler">Eserler</a>
+        <a href="#programlar">Sanatla Buluşma</a>
+        <a href="#yazilar">Yazılar</a>
+        <a href="sergiler.html">Sergiler</a>
+        <a href="sanatci.html">Sanatçı</a>
+        <a href="#iletisim">İletişim</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-picker" id="theme-picker">
+          <button
+            id="theme-menu-btn"
+            class="icon-btn"
+            type="button"
+            aria-haspopup="menu"
+            aria-expanded="false"
+            aria-controls="theme-menu"
+            title="Web sitesi temasını değiştir"
+          >
+            <span id="theme-swatch-dot" class="theme-dot" aria-hidden="true"></span>
+            <span class="theme-label" id="theme-label">Toprak &amp; Kil</span>
+            <span class="theme-caret" aria-hidden="true">▾</span>
+          </button>
+
+          <div id="theme-menu" class="theme-menu" role="menu" aria-label="Tema seçici">
+            <p class="theme-menu-heading">Galeri Teması Seçin</p>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="ege" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f4f1ea"></i>
+                <i style="background:#496556"></i>
+                <i style="background:#4b6b7c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Ege Atölyesi</strong>
+                <small>Keten, adaçayı &amp; deniz</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="muze" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fafafa"></i>
+                <i style="background:#e5e5e5"></i>
+                <i style="background:#111111"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Müze Beyazı</strong>
+                <small>Saf minimalist galeri</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="gece" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#101214"></i>
+                <i style="background:#1f2328"></i>
+                <i style="background:#c9a46c"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Gece Sergisi</strong>
+                <small>Koyu antrasit &amp; pirinç</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="eskiz" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fbf7ef"></i>
+                <i style="background:#1c2a44"></i>
+                <i style="background:#8b3a3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Eskiz Defteri</strong>
+                <small>Krem kâğıt &amp; çini laciverti</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="toprak" aria-checked="true">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#f6f2eb"></i>
+                <i style="background:#9f563e"></i>
+                <i style="background:#1b1917"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Toprak &amp; Kil</strong>
+                <small>Taş grisi &amp; terakota</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+
+            <button class="theme-option" type="button" role="menuitemradio" data-theme="neseli" aria-checked="false">
+              <span class="theme-swatches" aria-hidden="true">
+                <i style="background:#fffaf1"></i>
+                <i style="background:#2b59c3"></i>
+                <i style="background:#e29c3a"></i>
+              </span>
+              <span class="theme-option-text">
+                <strong>Neşeli Atölye</strong>
+                <small>Krem, kobalt &amp; aşı boyası</small>
+              </span>
+              <span class="theme-check" aria-hidden="true">✓</span>
+            </button>
+          </div>
+        </div>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Menüyü aç veya kapat"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="ust">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">NAZAN SANAT · Sergi, Atölye ve Sanat Kültürü</p>
+          <h1>Işık, doku ve <em>paylaşılan</em> sanatın izinde.</h1>
+          <p class="hero-lead">
+            Bu sayfa; doğal ahşap, dönüşüm ve heykel-asamblaj eserlerinin
+            sergilendiği, aynı zamanda çocuklara, gençlere ve yetişkinlere
+            sanatı sevdirmeyi amaçlayan buluşma, tanıtım ve yazıların
+            paylaşıldığı açık bir sanat alanıdır.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#eserler" class="btn btn-primary">Eserleri İncele</a>
+            <a href="#programlar" class="btn btn-outline">Sanatla Buluşma</a>
+          </div>
+
+          <dl class="hero-stats">
+            <div>
+              <dt>11</dt>
+              <dd>Sergilenen Eser</dd>
+            </div>
+            <div>
+              <dt>3</dt>
+              <dd>Eser Koleksiyonu</dd>
+            </div>
+            <div>
+              <dt>6</dt>
+              <dd>Atölye Yazısı</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-showcase reveal" aria-label="Öne çıkan eserler slayt gösterisi">
+          <div class="frame-mat hero-frame">
+            <div
+              id="hero-slide-stage"
+              class="hero-slide-stage"
+              role="button"
+              tabindex="0"
+              aria-label="Mevcut eseri büyüt"
+            >
+              <img
+                src="images/nazan-eser-01.jpg"
+                alt="Birlikte — Altılı Ahşap Figürler"
+                class="hero-slide-img active"
+                style="object-position: center 20%;"
+              />
+            </div>
+
+            <button
+              id="hero-prev"
+              class="hero-slide-arrow prev"
+              type="button"
+              aria-label="Önceki eser"
+            >
+              &#8592;
+            </button>
+            <button
+              id="hero-next"
+              class="hero-slide-arrow next"
+              type="button"
+              aria-label="Sonraki eser"
+            >
+              &#8594;
+            </button>
+          </div>
+
+          <figcaption class="placard">
+            <div class="placard-info">
+              <span id="hero-slide-tag" class="placard-tag">Öne Çıkan Eser · 01 / 11</span>
+              <strong id="hero-slide-title">Birlikte — Altılı Ahşap Figürler</strong>
+              <span id="hero-slide-meta" class="placard-meta">Ahşap Figürler · 6'lı grup kompozisyon · 2026</span>
+            </div>
+            <button id="hero-open-lightbox" class="placard-cta placard-cta-btn" type="button">
+              İncele →
+            </button>
+          </figcaption>
+
+          <div class="hero-slide-controls">
+            <div id="hero-slide-dots" class="hero-slide-dots" role="tablist" aria-label="Slayt seçimi"></div>
+            <button
+              id="hero-autoplay-toggle"
+              class="hero-play-btn"
+              type="button"
+              aria-label="Slayt gösterisini duraklat"
+              title="Duraklat / Oynat"
+            >
+              ❚❚
+            </button>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Galeri -->
+    <section id="eserler" class="section gallery-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Çevrimiçi Sergi</p>
+            <h2>Eserler</h2>
+          </div>
+          <p class="section-desc">
+            Eserler yalnızca sergileme ve paylaşım amaçlıdır. Büyük görünüm ve
+            sanatçının esere dair bakış notu için üzerine tıklayabilirsiniz.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Eser kategorileri">
+          <div class="filter-pills">
+            <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+              Tümü
+            </button>
+            <button class="filter-btn" type="button" data-filter="figurler" role="tab" aria-selected="false">
+              Ahşap Figürler
+            </button>
+            <button class="filter-btn" type="button" data-filter="doga" role="tab" aria-selected="false">
+              Doğa &amp; Canlılar
+            </button>
+            <button class="filter-btn" type="button" data-filter="asamblaj" role="tab" aria-selected="false">
+              Asamblaj &amp; Form
+            </button>
+          </div>
+          <span id="gallery-count" class="gallery-count">11 eser sergileniyor</span>
+        </div>
+
+        <div id="gallery-grid" class="gallery-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Sanatla Buluşma -->
+    <section id="programlar" class="section programs-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <p class="eyebrow">Sanat Kültürü</p>
+            <h2>Sanatla Buluşma Faaliyetleri</h2>
+          </div>
+          <p class="section-desc">
+            Sanatın yalnızca galerilerde izlenen değil, merakla deneyimlenen
+            bir ifade biçimi olması için yürütülen tanıtım ve paylaşım
+            etkinlikleri.
+          </p>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card reveal">
+            <div class="program-top">
+              <span class="age-badge">Keşif &amp; Oyun</span>
+              <span class="program-num">01</span>
+            </div>
+            <h3>Renklerle Oyun ve Hayal Keşfi</h3>
+            <p>
+              “Doğru ya da yanlış çizim” kaygısı taşımadan renk, doku ve hikaye
+              kurma özgürlüğünü deneyimlemeye davet eden yaratıcı buluşmalar.
+            </p>
+            <ul class="program-list">
+              <li>Masal ve doğa gözlemi temelli serbest resim etkinlikleri</li>
+              <li>Eser okuma oyunları ile müze ve sergi sevgisi kazanma</li>
+              <li>Doğal ve geri dönüştürülmüş malzemelerle doku denemeleri</li>
+            </ul>
+            <a href="#yazilar" class="text-link">
+              Atölye yazılarını incele →
+            </a>
+          </article>
+
+          <article class="program-card reveal">
+            <div class="program-top">
+              <span class="age-badge">Gözlem &amp; İfade</span>
+              <span class="program-num">02</span>
+            </div>
+            <h3>Görsel İfade ve Kendi Bakışını Bulma</h3>
+            <p>
+              Duyguları ve düşünceleri çizgi, renk ve kompozisyonla anlatmaya
+              destek olan; merakı ve özgün bakış açısını besleyen paylaşımlar.
+            </p>
+            <ul class="program-list">
+              <li>Günlük eskiz defteri tutma ve gözlem pratiği</li>
+              <li>Çağdaş sanat akımlarını sohbet eşliğinde tanıma</li>
+              <li>Okul söyleşileri ve farklı teknikleri deneyimleme günleri</li>
+            </ul>
+            <a href="#yazilar" class="text-link">
+              Atölye yazılarını incele →
+            </a>
+          </article>
+
+          <article class="program-card reveal">
+            <div class="program-top">
+              <span class="age-badge">Sohbet &amp; Paylaşım</span>
+              <span class="program-num">03</span>
+            </div>
+            <h3>Yavaşlama, Merak ve Sanat Sohbetleri</h3>
+            <p>
+              “Benim çizim yeteneğim yok” ön yargısını geride bırakarak, günlük
+              hayatın hızında sanatla nefes almak isteyen herkese açık
+              buluşmalar.
+            </p>
+            <ul class="program-list">
+              <li>Başlangıç düzeyi gerektirmeyen renk ve eskiz paylaşımları</li>
+              <li>Sergi gezileri sonrası sanat tarihi ve eser sohbetleri</li>
+              <li>Gündelik yaşamda estetik farkındalık üzerine okumalar</li>
+            </ul>
+            <a href="#yazilar" class="text-link">
+              Atölye yazılarını incele →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Yazılar & Atölye Defteri -->
+    <section id="yazilar" class="section articles-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <h2>Okumalar &amp; Atölye Defteri</h2>
+          </div>
+          <p class="section-desc">
+            Her yaştan okuyucu için sanata yaklaşmayı kolaylaştıran kısa
+            rehberler, gözlemler ve denemeler.
+          </p>
+        </div>
+
+        <div id="articles-grid" class="articles-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Sanatçı Sözü -->
+    <section class="quote-band">
+      <div class="container quote-inner reveal">
+        <blockquote>
+          “Sanat yalnızca birkaç kişinin anlayacağı kapalı bir dil değildir;
+          bir çocuğun merakıyla, bir gencin arayışıyla ve bir yetişkinin durup
+          bakmasıyla herkesin hayatına dokunur.”
+        </blockquote>
+        <cite>— Nazan Uzungül Köse, NAZAN SANAT</cite>
+      </div>
+    </section>
+
+    <!-- Alt Sayfa Yönlendirme Kartları (Sergiler & Sanatçı) -->
+    <section class="section subpage-preview-section">
+      <div class="container">
+        <div class="subpage-links-grid">
+          <a href="sergiler.html" class="subpage-link-card reveal">
+            <span class="eyebrow">Seçili Kronoloji</span>
+            <h2>Sergiler &amp; Söyleşiler</h2>
+            <p>
+              Doğaya Bakış başta olmak üzere sergiler, öne çıkan seçkiler ve
+              halka açık sanat buluşmaları arşivini inceleyin.
+            </p>
+            <span class="text-link">Sergiler sayfasına git →</span>
+          </a>
+
+          <a href="sanatci.html" class="subpage-link-card reveal">
+            <span class="eyebrow">Biyografi &amp; Yaklaşım</span>
+            <h2>Sanatçı Hakkında</h2>
+            <p>
+              Nazan Uzungül Köse’nin üretim yolculuğu, doğal malzeme ve dönüşüm
+              anlayışı ile atölye ilkeleri hakkında daha fazla bilgi edinin.
+            </p>
+            <span class="text-link">Sanatçı sayfasına git →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- İletişim -->
+    <section id="iletisim" class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <p class="eyebrow">İletişim &amp; Etkinlikler</p>
+          <h2>Söyleşi, sergi veya sanat buluşması için ulaşın.</h2>
+          <p>
+            Okul ve kültür merkezi söyleşileri, çocuklar, gençler veya
+            yetişkinlere yönelik sanat tanıtım etkinlikleri, sergi davetleri ya
+            da eserler hakkında sohbet etmek için yazabilirsiniz.
+          </p>
+
+          <ul class="contact-details">
+            <li>
+              <span class="detail-label">Atölye &amp; Sergi</span>
+              <span>Antalya · Kaleiçi ve Açık Sanat Buluşmaları</span>
+            </li>
+            <li>
+              <span class="detail-label">E-posta</span>
+              <a href="mailto:iletisim@nazansanat.art">iletisim@nazansanat.art</a>
+            </li>
+            <li>
+              <span class="detail-label">Açık Atölye &amp; Buluşmalar</span>
+              <span>Sergi ve etkinlik duyuruları üzerinden ücretsiz katılım</span>
+            </li>
+          </ul>
+
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/nazanhuseyinheykel/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-instagram"
+              aria-label="Instagram hesabı: @nazanhuseyinheykel"
+            >
+              <span class="social-badge social-badge-ig" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+              </span>
+              <span class="social-btn-text">
+                <strong>Instagram</strong>
+                <small>@nazanhuseyinheykel</small>
+              </span>
+              <span class="social-arrow" aria-hidden="true">↗</span>
+            </a>
+
+            <a
+              href="https://www.facebook.com/hkose08?rdid=7yfkQo71GkPcl4kz&amp;share_url=https%253A%252F%252Fwww.facebook.com%252Fshare%252F18yeCJ6LmW%252F#"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-btn social-facebook"
+              aria-label="Facebook sayfası"
+            >
+              <span class="social-badge social-badge-fb" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor">
+                  <path d="M15.12 5.32H17V2.14A26.11 26.11 0 0 0 14.26 2c-2.72 0-4.58 1.66-4.58 4.7v2.62H6.61v3.56h3.07V22h3.68v-9.12h3.06l.46-3.56h-3.52V6.65c0-1.05.29-1.73 1.76-1.73z"/>
+                </svg>
+              </span>
+              <span class="social-btn-text">
+                <strong>Facebook</strong>
+                <small>Sayfayı ziyaret et</small>
+              </span>
+              <span class="social-arrow" aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form reveal" novalidate>
+          <div class="form-row">
+            <label for="name">Ad Soyad</label>
+            <input id="name" name="name" type="text" placeholder="Örn. Ayşe Yılmaz" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">E-posta</label>
+            <input id="email" name="email" type="email" placeholder="ornek@eposta.com" required />
+          </div>
+
+          <div class="form-row">
+            <label for="subject">Konu</label>
+            <input
+              id="subject"
+              name="subject"
+              type="text"
+              placeholder="Örn. Okul söyleşisi, sergi daveti veya eser hakkında soru"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="message">Mesajınız</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Etkinlik fikrinizi, sorunuzu veya paylaşmak istediğiniz notu yazabilirsiniz..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full">Mesaj Gönder</button>
+          <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo-wrap footer-logo-wrap">
+          <img src="images/logo-mark.png" alt="NAZAN SANAT" class="footer-logo" />
+        </span>
+        <p>&copy; <span id="year"></span> NAZAN SANAT — Sergi ve Sanat Paylaşım Alanı.</p>
+      </div>
+      <a href="#ust" class="back-top">Yukarı dön ↑</a>
+    </div>
+  </footer>
+
+  <!-- Eser Lightbox Modal -->
+  <div
+    id="lightbox"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="lightbox-title"
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <button
+        id="lightbox-close"
+        class="lightbox-close"
+        type="button"
+        aria-label="Kapat"
+      >
+        &times;
+      </button>
+
+      <div class="lightbox-media">
+        <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Önceki eser">
+          &#8592;
+        </button>
+        <img id="lightbox-img" src="" alt="" />
+        <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Sonraki eser">
+          &#8594;
+        </button>
+      </div>
+
+      <div class="lightbox-info">
+        <div class="lightbox-meta-top">
+          <span id="lightbox-category" class="eyebrow"></span>
+          <span id="lightbox-series" class="series-pill"></span>
+        </div>
+        <h3 id="lightbox-title"></h3>
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+
+        <div class="curatorial-note">
+          <span class="note-label">Eserde Nelere Bakabiliriz?</span>
+          <p id="lightbox-note"></p>
+        </div>
+
+        <dl class="lightbox-specs">
+          <div>
+            <dt>Yıl</dt>
+            <dd id="lightbox-year"></dd>
+          </div>
+          <div>
+            <dt>Teknik</dt>
+            <dd id="lightbox-medium"></dd>
+          </div>
+          <div>
+            <dt>Boyut</dt>
+            <dd id="lightbox-dimensions"></dd>
+          </div>
+        </dl>
+
+        <button id="lightbox-inquire" class="btn btn-outline btn-full" type="button">
+          Bu Eser Hakkında Soru Sor / Yorum Yaz
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Yazı Okuma Modalı -->
+  <div
+    id="article-modal"
+    class="lightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-hidden="true"
+    aria-labelledby="article-modal-title"
+  >
+    <div class="lightbox-backdrop" data-close-article></div>
+    <div class="article-dialog">
+      <button
+        id="article-modal-close"
+        class="lightbox-close"
+        type="button"
+        aria-label="Yazıyı kapat"
+      >
+        &times;
+      </button>
+
+      <div class="article-dialog-meta">
+        <span class="eyebrow">Atölye Defteri</span>
+        <span id="article-modal-readtime" class="article-readtime"></span>
+      </div>
+
+      <h3 id="article-modal-title"></h3>
+      <p id="article-modal-lead" class="article-modal-lead"></p>
+
+      <div id="article-modal-body" class="article-modal-body"></div>
+
+      <div class="article-tip-box">
+        <span class="note-label">Denemek İster misiniz?</span>
+        <p id="article-modal-activity"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
